@@ -1,0 +1,206 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+body{
+    background:#f7f7f7;
+    color:#333;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.hero{
+    height: 330px;
+    background: linear-gradient(135deg, #17314f 0%, #2d2f68 100%);
+    text-align: center;
+    color:white;
+    padding-top: 65px;
+}
+
+.hero h1{
+    font-size: 42px;
+    font-weight: 400;
+    margin-bottom: 22px;
+}
+
+.hero p{
+    font-size: 14px;
+    line-height: 1.45;
+    color: #c9d0df;
+    font-weight: 600;
+}
+
+.pricing-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 26px;
+    margin-top: -95px;
+    position: relative;
+    z-index: 2;
+}
+
+.pricing-card {
+    width: 255px;
+    background: white;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.23);
+    transition: 0.25s ease;
+    cursor:pointer;
+}
+
+.pricing-card:hover {
+    transform: scale(1.06);
+}
+
+.pricing-card.selected { 
+    transform: scale(1.06);
+    outline: 3px solid #0ea5e9;
+}
+
+.card-header {
+    height: 50px;
+    background: #3f4656; 
+    color: #ffffff;
+    padding: 17px 22px;
+    font-size: 14px;
+    font-weight: 700;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card-header small{
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.card-body{
+    padding: 32px 34px 30px; 
+}
+
+.price {
+    text-align: center;
+    color: #333;
+    margin-bottom: 26px;
+}
+
+.currency {
+    font-size: 18px;
+    vertical-align: top;
+    position: relative;
+    top: 13px;
+    color: #777;
+}
+
+.amount {
+    font-size: 58px;
+    font-weight: 300;
+    line-height: 1;
+}
+
+.month {
+    font-size: 13px; 
+    color: #999;
+}
+
+hr {
+    border:none;
+    border-top: 1px solid #d6d6d6;
+    margin-bottom: 26px;
+}
+
+.features {
+    list-style: none;
+    font-size: 13px;
+    line-height: 1.35;
+    color:#444;
+    min-height: 58px;
+}
+
+.buy-btn {
+    display: block;
+    margin: 30px auto 0;
+    width: 112px;
+    height: 34px;
+    border: none;
+    background: #0ea5e9;
+    color: white;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 3px 7px rgba(14, 165, 233, 0.35);
+}
+
+.buy-btn:hover {
+    background: #0284c7;
+}
+
+.faq {
+    padding: 95px 20px 50px;
+    text-align: center;
+}
+
+
+.faq h2 {
+    font-size: 29px;
+    font-weight: 300;
+    color: #666;
+}
+
+.faq-grid {
+    display: flex; 
+    justify-content: center;
+    gap: 150px;
+    margin-top: 78px;
+}
+
+.faq-item {
+    max-width: 300px;
+    text-align: left;
+}
+
+.faq-item h3 {
+    font-size: 15px;
+    font-weight: 600;
+    color: #777;
+    margin-bottom: 12px;
+}
+
+.faq-item p {
+    font-size: 13px;
+    line-height: 1.5;
+    color: #aaa;
+}
+
+@media (max-width: 768px) {
+    .hero {
+        height: auto;
+        padding: 55px 150px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .pricing-wrapper {
+        flex-direction: column;
+        align-items: center;
+        margin-top: -120px;
+    }
+
+    .pricing-card {
+        width: 25px;
+    }
+
+    .faq-grid {
+        flex-direction: column;
+        align-items: center;
+        gap: 40px;
+    }
+
+    .faq-item {
+        max-width: 285px;
+    }
+}
